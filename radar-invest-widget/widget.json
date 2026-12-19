@@ -1,1 +1,41 @@
-{"skill": "070e2f67.421ac75b", "harness": "1.1", "name": "Radar Invest", "prompt": "Une application de conseil en investissement qui me montre les indices et les combinaisons d'indices les plus rentables, les indices qui traitent de l'IA, les IPO à venir mises à jour chaque jour, et des questions à l'IA en premier", "look": {"level": 2, "style": "Leaderboard", "idea": "Quels indices et mixes rapportent le plus", "hero": "le classement des indices sur 1 an, rang en pastille", "archetype": "color-coded list", "palette": "light green, deep green ink, deep red for losses", "type": "rounded"}, "hosts": ["query1.finance.yahoo.com"], "location": false, "settings": [], "connector": null, "feed": true, "updates": [{"kind": "poll", "origin": "inferred", "minutes": 60}, {"kind": "routine", "origin": "asked", "words": "chaque jour", "cron": "CRON_TZ=Europe/Paris 38 7 * * *", "when": "chaque matin vers 8 h", "reads": [], "most": {"ipos": 8, "answers": 3}}]}
+{
+ "skill": "070e2f67.ed950155",
+ "harness": "1.1",
+ "name": "Radar Invest",
+ "prompt": "Une application de conseil en investissement qui me montre les indices et les combinaisons d'indices les plus rentables, les indices qui traitent de l'IA, les entreprises des indices et celles qui montent le plus, les IPO à venir mises à jour chaque jour, et des questions à l'IA en premier",
+ "look": {
+  "level": 2,
+  "style": "Leaderboard",
+  "idea": "Quels indices et mixes rapportent le plus",
+  "hero": "le classement des indices sur 1 an, rang en pastille",
+  "archetype": "color-coded list",
+  "palette": "light green, deep green ink, deep red for losses",
+  "type": "rounded"
+ },
+ "hosts": [
+  "query1.finance.yahoo.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "routine",
+   "origin": "asked",
+   "words": "chaque jour",
+   "cron": "CRON_TZ=Europe/Paris 38 7 * * *",
+   "when": "chaque matin vers 8 h",
+   "reads": [],
+   "most": {
+    "ipos": 8,
+    "answers": 3
+   }
+  }
+ ]
+}
